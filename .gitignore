@@ -1,0 +1,5 @@
+GadgetGroove.app/
+*.dmg
+.DS_Store
+build/
+.build-tmp/
